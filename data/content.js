@@ -104,7 +104,7 @@ window.SITE = {
       {
         title: { tr: "Açık girişimler", en: "Open initiatives" },
         items: [
-          { years: "2026", url: "https://drblockfounder.github.io/SokratikYZ/", title: { tr: "Soru Soran Makine: yapay zekâ ile Sokratik öğrenme", en: "The Questioning Machine: Socratic learning with AI" }, desc: { tr: "Ortaokul ve lise öğrencileri için etkileşimli eğitim sitesi.", en: "An interactive learning site for secondary and high school students." } },
+          { years: "2026", url: "https://eniskaraarslan.github.io/SokratikYZ/", title: { tr: "Soru Soran Makine: yapay zekâ ile Sokratik öğrenme", en: "The Questioning Machine: Socratic learning with AI" }, desc: { tr: "Ortaokul ve lise öğrencileri için etkileşimli eğitim sitesi.", en: "An interactive learning site for secondary and high school students." } },
           { years: "2021 –", title: { tr: "Journal of Metaverse", en: "Journal of Metaverse" }, desc: { tr: "Kurucusu ve baş editörü olduğum hakemli dergi.", en: "A peer-reviewed journal I founded and edit." } },
           { years: "2021 – 2022", title: { tr: "DS4H: merkeziyetsiz araştırma ağı", en: "DS4H: a decentralized research network" } }
         ]
