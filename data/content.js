@@ -22,7 +22,7 @@ window.SITE = {
     { label: "Google Scholar", url: "https://scholar.google.com/citations?user=D3dqZ5UAAAAJ" },
     { label: "DBLP", url: "https://dblp.org/pid/135/1833.html" },
     { label: "GitHub", url: "https://github.com/eniskaraarslan" },
-    { label: "MSKÜ DTCS Lab", url: "https://www.linkedin.com/company/105439828/" }
+    { label: "MSKÜ DTCS Lab", url: "https://eniskaraarslan.github.io/dtcslab/" }
   ],
 
   bio: {
