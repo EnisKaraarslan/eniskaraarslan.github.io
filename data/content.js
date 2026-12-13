@@ -132,9 +132,9 @@ window.SITE = {
         items: [
           { code: "CENG 3007", name: { tr: "Computer Networks (Bilgisayar Ağları)", en: "Computer Networks" }, level: "ug" },
           { code: "CENG 3550", name: { tr: "Decentralized Systems and Applications (Merkeziyetsiz Sistemler ve Uygulamaları)", en: "Decentralized Systems and Applications" }, level: "ug" },
-          { code: "", name: { tr: "Senior Design Project I (Bitirme Projesi I)", en: "Senior Design Project I" }, level: "ug" },
+          { code: "CENG 4011", name: { tr: "Senior Design Project I (Bitirme Projesi I)", en: "Senior Design Project I" }, level: "ug" },
           { code: "YZ 5521", name: { tr: "Veri Analitiğine Giriş", en: "Introduction to Data Analytics" }, level: "gr" },
-          { code: "", name: { tr: "Communication Networks (Haberleşme Ağları)", en: "Communication Networks" }, level: "gr" }
+          { code: "CENG5517", name: { tr: "Communication Networks (Haberleşme Ağları)", en: "Communication Networks" }, level: "gr" }
         ]
       },
       {
@@ -142,9 +142,9 @@ window.SITE = {
         items: [
           { code: "CENG 2034", name: { tr: "Operating Systems (İşletim Sistemleri)", en: "Operating Systems" }, level: "ug" },
           { code: "CENG 3544", name: { tr: "Computer and Network Security (Bilgisayar ve Ağ Güvenliği)", en: "Computer and Network Security" }, level: "ug" },
-          { code: "", name: { tr: "Senior Design Project II (Bitirme Projesi II)", en: "Senior Design Project II" }, level: "ug" },
+          { code: "CENG 4012", name: { tr: "Senior Design Project II (Bitirme Projesi II)", en: "Senior Design Project II" }, level: "ug" },
           { code: "CENG 5504", name: { tr: "Security Engineering (Güvenlik Mühendisliği)", en: "Security Engineering" }, level: "gr" },
-          { code: "", name: { tr: "Veri Mahremiyeti ve Güvenliği", en: "Data Privacy and Security" }, level: "gr" }
+          { code: "YZ5518", name: { tr: "Veri Mahremiyeti ve Güvenliği", en: "Data Privacy and Security" }, level: "gr" }
         ]
       }
     ]
