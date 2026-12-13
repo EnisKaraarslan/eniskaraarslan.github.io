@@ -23,16 +23,42 @@ Tüm metinler `data/content.js` dosyasındadır; her metin `{ tr: "...", en: "..
 | Fotoğraf | `assets/foto.jpg` dosyasını değiştir (kare, en az 480 piksel) |
 | Renkler ve yazı tipleri | `assets/style.css` başındaki `:root` değişkenleri |
 
-## Yayınlar ve ORCID
+## Yayınlar (Google Scholar listesi)
 
-Yayınlar sayfasındaki tam liste, sayfa her açıldığında ORCID'in herkese açık API'sinden çekilir
-(`https://pub.orcid.org/v3.0/0000-0002-3595-8783/works`). Yeni bir yayın eklemek için
-ORCID kaydını güncellemen yeterlidir; sitede bir şey değiştirmen gerekmez.
+Yayınlar sayfası `data/publications.js` dosyasını gösterir. Bu dosya, Google Scholar'dan dışa
+aktarılan `data/scholar.bib` dosyasından otomatik üretilir.
 
-- Yalnızca ORCID'de görünürlüğü **"Everyone"** olan yayınlar listelenir.
-- ORCID özet verisinde yazar listesi bulunmaz; bu yüzden listede başlık, dergi, yıl ve tür gösterilir.
-- ORCID'e ulaşılamazsa `data/content.js` içindeki `selected` listesi gösterilir.
-- Ana sayfadaki "Seçilmiş Yayınlar" ORCID'den gelmez; `selected` listesini elle düzenlersin.
+**Yeni yayın eklemek için:**
+
+1. Google Scholar profilinde başlık satırındaki kutuyla tüm yayınları seç → **Dışa aktar → BibTeX**.
+2. Çıkan metni GitHub'da `data/scholar.bib` dosyasının içeriğiyle değiştirip kaydet.
+3. "Verileri güncelle" işi kendiliğinden çalışır ve listeyi bir iki dakikada yeniler.
+
+Kayıtlar şu başlıklara ayrılır: dergi makaleleri, bildiriler, kitap bölümleri, kitaplar ve
+editörlükler, patent; "Diğer çalışmalar" altında ön baskılar, doktora tezi, yönetilen tezler,
+çeviri, mesleki ve popüler yazılar, sunumlar ve ders notları, kılavuzlar ve raporlar.
+
+- Yanlış başlığa düşen ya da gösterilmesini istemediğin kayıt için `data/pub-overrides.json`
+  dosyasını düzenle (`category` ile başlık değiştir, `drop` ile gizle).
+- Aynı başlıklı yinelenen kayıtlardan bilgisi en dolu olan tutulur.
+- ORCID yalnızca eksik DOI bağlantılarını tamamlamak için kullanılır; ORCID'e ulaşılamasa da liste çalışır.
+- Ana sayfadaki "Seçilmiş Yayınlar" `data/content.js` içindeki `selected` listesinden gelir.
+
+## Atıf göstergeleri
+
+Ana sayfadaki kutular `data/metrics.js` dosyasını gösterir. `.github/workflows/update-data.yml`
+işi her pazartesi çalışıp değerleri günceller; Actions sekmesinden elle de başlatılabilir.
+
+| Kaynak | Nasıl güncellenir | Gereken secret |
+| --- | --- | --- |
+| OpenAlex | Otomatik | `OPENALEX_API_KEY` |
+| Scopus | Otomatik (kurum erişimi gerekir) | `SCOPUS_API_KEY`, gerekirse `SCOPUS_INSTTOKEN` |
+| Google Scholar | Profil sayfası okunmaya çalışılır; Google engellerse eski değer kalır | yok |
+| Web of Science | Elle: `data/metrics.js` içinde değerleri yaz | yok |
+
+Secret eklemek: depo → **Settings → Secrets and variables → Actions → New repository secret**.
+Değeri olmayan kaynak sitede gösterilmez. Bir kaynağı tamamen elle yönetmek istersen
+`data/metrics.js` içinde o kaynağın `"auto"` değerini `false` yap.
 
 ## Yeni sayfa ekleme
 

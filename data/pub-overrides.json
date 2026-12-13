@@ -1,0 +1,14 @@
+{
+  "_aciklama": "Scholar listesine elle düzeltmeler. 'drop': başlığında bu ifade geçen kayıt sitede gösterilmez. 'category': başlığında bu ifade geçen kayıt belirtilen başlığa taşınır. Başlıklar: journal, conference, chapter, book, patent, preprint, thesis, supervised, translation, magazine, talk, report.",
+  "drop": [
+    "OpenAI ChatGPT Generated Literature Review: Digital Twin in Healthcare. Emerging Computer Technologies"
+  ],
+  "category": {
+    "Management of Behavioral Addictions via Artificial Intelligence": "book",
+    "Akıllı Telefonlarda Gizlilik ve Mahremiyet": "conference",
+    "Merkezi Olmayan Uygulamalar için": "conference",
+    "Mühendislik-mimarlık Eğitiminde Yapay Zeka Destekli Sokratik": "magazine",
+    "Kodlamadan Düşünmeye": "magazine",
+    "KURUMSAL AĞLARDA ZARARLI YAZILIMLARLA MÜCADELE KILAVUZU": "report"
+  }
+}

@@ -1,6 +1,6 @@
 /* Sitenin tüm içeriği bu dosyada. Metinleri değiştirmek için yalnızca burayı düzenle.
    Her metin iki dilde yazılır: { tr: "...", en: "..." }
-   Tam yayın listesi ORCID'den otomatik gelir; ana sayfadaki seçilmiş yayınları "selected" listesinden sen belirlersin. */
+   Tam yayın listesi data/publications.js dosyasından gelir (Scholar dışa aktarımı); ana sayfadaki seçilmiş yayınları "selected" listesinden sen belirlersin. */
 window.SITE = {
   orcid: "0000-0002-3595-8783",
   name: "Enis Karaarslan",
@@ -62,7 +62,7 @@ window.SITE = {
   ],
 
   /* Ana sayfadaki "Seçilmiş Yayınlar" listesi. Elle düzenle: satır ekle, sil ya da sırasını değiştir.
-     Yayınlar sayfasındaki tam liste ise ORCID'den otomatik gelir. */
+     Yayınlar sayfasındaki tam liste data/publications.js dosyasından gelir. */
   selected: [
     { authors: "Karaboğa D., Karaarslan E.", year: 2026, title: "Secure Cross-Cloud Federated Learning: A Layered Defense Architecture", venue: "Computer, 59(5), 45–54", doi: "10.1109/MC.2025.3649076" },
     { authors: "Aydın Ö., Karaarslan E.", year: 2026, title: "Generative AI in Academic Writing: A Comparison of DeepSeek, Qwen, ChatGPT, Gemini, Llama, Mistral, and Gemma", venue: "Turkish Journal of Engineering, 10(2), 592–607", doi: "10.31127/tuje.1838765" },

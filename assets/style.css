@@ -84,3 +84,21 @@ p { margin: 0 0 14px; }
   .timeline li, .courses li { grid-template-columns: 1fr; gap: 0; }
   .pub { grid-template-columns: 1fr; gap: 0; }
 }
+
+/* atıf göstergeleri */
+.metrics-sec { margin-top: 36px; }
+.metrics { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; }
+.metric { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; color: var(--ink); text-decoration: none; }
+a.metric:hover { border-color: var(--accent); }
+.metric-src { display: block; font-weight: 600; font-size: .92rem; color: var(--accent); }
+.metric dl { display: flex; gap: 18px; margin: 8px 0 6px; }
+.metric dt { font-size: .74rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.metric dd { margin: 0; font: 600 1.45rem/1.2 var(--serif); font-variant-numeric: tabular-nums; }
+.metric-date { font-size: .78rem; color: var(--muted); }
+
+/* yayın sayfası: bölümler ve süzgeçler */
+.sec { margin: 44px 0 0; padding-bottom: 8px; border-bottom: 2px solid var(--ink); font-size: 1.5rem; }
+.chips .n { color: var(--muted); font-size: .8rem; margin-left: 2px; }
+.chips button[aria-pressed="true"] .n { color: inherit; opacity: .8; }
+.chips-label { align-self: center; font-size: .8rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin-right: 4px; }
+.subcat { margin: 32px 0 4px; font-size: 1.15rem; color: var(--accent); }
