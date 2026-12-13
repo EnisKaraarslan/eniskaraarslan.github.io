@@ -27,8 +27,8 @@ window.METRICS = {
    "key": "scopus",
    "label": "Scopus",
    "url": "",
-   "citations": null,
-   "h": null,
+   "citations": 513,
+   "h": 13,
    "i10": null,
    "date": null,
    "auto": true
@@ -37,8 +37,8 @@ window.METRICS = {
    "key": "wos",
    "label": "Web of Science",
    "url": "",
-   "citations": null,
-   "h": null,
+   "citations": 113,
+   "h": 6,
    "i10": null,
    "date": null,
    "auto": false
