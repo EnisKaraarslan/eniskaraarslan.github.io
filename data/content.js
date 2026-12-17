@@ -82,7 +82,6 @@ window.SITE = {
         title: { tr: "TÜBİTAK destekli projeler (danışman)", en: "TÜBİTAK-funded projects (advisor)" },
         items: [
           { years: "2024 – 2026", title: { tr: "Blokzinciri üzerinde MPC ile finans sektöründe veri paylaşımında güven ve gizlilik", en: "Trust and privacy in financial data sharing with MPC on blockchain" } },
-          { years: "2024 – 2025", title: { tr: "Oto-konsensüs katılım blokzinciri oy sistemi", en: "Auto-consensus participation blockchain voting system" } },
           { years: "2023 – 2024", title: { tr: "Endüstriyel uç nokta ekipmanları için düşük güçlü, uzun menzilli akıllı LoRaWAN kablosuz modülü", en: "Low-power, long-range smart LoRaWAN wireless module for industrial edge equipment" } },
           { years: "2020 – 2022", title: { tr: "I-DELTA: Birlikte çalışabilir dağıtık defter / blokzincir altyapısı ve uygulamaları", en: "I-DELTA: Interoperable distributed ledger / blockchain infrastructure and applications" } },
           { years: "2021 – 2022", title: { tr: "Meyvelerin dalından tüketiciye blokzinciri ile izlenebilirliği", en: "Farm-to-consumer fruit traceability with blockchain" } }
@@ -110,8 +109,9 @@ window.SITE = {
         ]
       },
       {
-        title: { tr: "Danışmanlığını yaptığım öğrenci projeleri (Teknofest / TÜBİTAK 2242)", en: "Student projects I advised (Teknofest / TÜBİTAK 2242)" },
+        title: { tr: "Danışmanlığını yaptığım öğrenci projelerinden seçki (Teknofest / TÜBİTAK 2242)", en: "Student projects I advised (Teknofest / TÜBİTAK 2242)" },
         items: [
+          { years: "2024 – 2025", title: { tr: "Oto-konsensüs katılım blokzinciri oy sistemi", en: "Auto-consensus participation blockchain voting system" } },
           { years: "2024", title: { tr: "DepoZinciri (finalist)", en: "DepoZinciri (finalist)" } },
           { years: "2023", title: { tr: "LunaJo: merkeziyetsiz tasarım ve tedarik sistemi (Türkiye birincisi)", en: "LunaJo: decentralized design and supply system (1st place in Türkiye)" } },
           { years: "2020", title: { tr: "STK-AKYS: afetler için kaynak yönetim sistemi (Türkiye ikincisi)", en: "NGO-RMSD: resource management system for disasters (2nd place in Türkiye)" } },
