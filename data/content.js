@@ -7,6 +7,15 @@ window.SITE = {
   photo: "assets/foto.jpg", // Fotoğraf eklemek için: dosyayı assets/ klasörüne koy ve "assets/foto.jpg" yaz
   email: "enis.karaarslan@mu.edu.tr",
 
+  // Arama motorlarında ve paylaşım kartlarında görünen sayfa açıklamaları (150-160 karakter)
+  seo: {
+    home: { tr: "Doç. Dr. Enis Karaarslan, Muğla Sıtkı Koçman Üniversitesi: siber güvenlik, yapay zekâ ajanlarının güvenliği, sıfır bilgi ispatları, blokzincir ve post-kuantum geçiş araştırmaları.", en: "Enis Karaarslan, Assoc. Prof. at Muğla Sıtkı Koçman University: research on cybersecurity, AI agent security, zero-knowledge proofs, blockchain and post-quantum migration." },
+    publications: { tr: "Enis Karaarslan'ın yayınları: siber güvenlik, blokzincir, yapay zekâ ve metaverse üzerine dergi makaleleri, bildiriler, kitap bölümleri, kitaplar ve patent.", en: "Publications of Enis Karaarslan: journal articles, conference papers, book chapters, books and a patent on cybersecurity, blockchain, AI and the metaverse." },
+    projects: { tr: "Enis Karaarslan'ın araştırma ve sanayi projeleri: siber güvenlik, blokzincir ve yapay zekâ üzerine TÜBİTAK, COST ve öğrenci projeleri.", en: "Research and industry projects of Enis Karaarslan: TÜBİTAK, COST and student projects on cybersecurity, blockchain and artificial intelligence." },
+    teaching: { tr: "Enis Karaarslan'ın Muğla Sıtkı Koçman Üniversitesi'nde verdiği dersler: bilgisayar ağları, güvenlik, merkeziyetsiz sistemler ve veri analizi.", en: "Courses taught by Enis Karaarslan at Muğla Sıtkı Koçman University: computer networks, security, decentralized systems and data analysis." },
+    hobbies: { tr: "Laboratuvarın dışında: Enis Karaarslan'ın hobileri ve ilgi alanları.", en: "Outside the lab: the hobbies and interests of Enis Karaarslan." },
+  },
+
   title: { tr: "Doç. Dr.", en: "Assoc. Prof." },
   affiliation: {
     tr: "Muğla Sıtkı Koçman Üniversitesi · Bilgisayar Mühendisliği Bölümü",

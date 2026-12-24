@@ -187,10 +187,30 @@
 
   const VIEWS = { home, publications, projects, teaching, hobbies };
 
+  // Arama motoru etiketlerini seçili dile göre günceller; yayınlar sayfasında yayın listesini işaretler.
+  function seoTags() {
+    const d = t(S.seo && S.seo[page]);
+    const set = (sel, v) => { const m = document.head.querySelector(sel); if (m && v) m.setAttribute("content", v); };
+    set('meta[name="description"]', d); set('meta[property="og:description"]', d); set('meta[name="twitter:description"]', d);
+    set('meta[property="og:title"]', document.title); set('meta[name="twitter:title"]', document.title);
+    if (page !== "publications" || !window.PUBS || document.getElementById("pubs-ld")) return;
+    const TYPES = { journal: "ScholarlyArticle", conference: "ScholarlyArticle", magazine: "ScholarlyArticle", preprint: "ScholarlyArticle", chapter: "Chapter", book: "Book" };
+    const items = window.PUBS.filter(p => TYPES[p.cat]).map((p, i) => {
+      const o = { "@type": TYPES[p.cat], name: p.title, headline: p.title, author: p.authors, datePublished: String(p.year), description: p.venue };
+      if (p.doi) o.sameAs = "https://doi.org/" + p.doi; else if (p.url) o.url = p.url;
+      return { "@type": "ListItem", position: i + 1, item: o };
+    });
+    const el = document.createElement("script");
+    el.type = "application/ld+json"; el.id = "pubs-ld";
+    el.textContent = JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", name: "Publications of " + S.name, itemListElement: items });
+    document.head.appendChild(el);
+  }
+
   function render() {
     const u = UI[lang];
     document.documentElement.lang = lang;
     document.title = page === "home" ? `${S.name} · ${t(S.tagline)}` : `${u.nav[page]} · ${S.name}`;
+    seoTags();
     app.innerHTML = header() + `<main class="wrap">${VIEWS[page]()}</main>` + footer();
     document.getElementById("lang").onclick = () => { lang = lang === "tr" ? "en" : "tr"; store.set("lang", lang); render(); };
     const q = document.getElementById("q");
