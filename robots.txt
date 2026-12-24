@@ -1,0 +1,6 @@
+# eniskaraarslan.github.io - kişisel site ve /dtcslab/ laboratuvar sitesi
+# Bu dosya "eniskaraarslan.github.io" deposunun ANA DİZİNİNDE durmalıdır.
+User-agent: *
+Allow: /
+
+Sitemap: https://eniskaraarslan.github.io/dtcslab/sitemap.xml
